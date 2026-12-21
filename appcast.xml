@@ -4,15 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Tandem</title>
         <item>
-            <title>0.2.18</title>
-            <pubDate>Sun, 20 Dec 2026 08:53:34 +0800</pubDate>
-            <sparkle:version>218</sparkle:version>
-            <sparkle:shortVersionString>0.2.18</sparkle:shortVersionString>
+            <title>0.2.19</title>
+            <pubDate>Mon, 21 Dec 2026 15:42:25 +0800</pubDate>
+            <sparkle:version>219</sparkle:version>
+            <sparkle:shortVersionString>0.2.19</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/rambocode/tandem/releases/download/v0.2.18/Tandem-macOS-universal.dmg" length="20882323" type="application/octet-stream" sparkle:edSignature="P2nv7LFPQncbAOxY/j+tOa4KhINn2z7lFIlfULekKcnet+5RyivVezhrl5naQr5BIST5aOtRacB7FMu06/8WBA=="></enclosure>
+            <enclosure url="https://github.com/rambocode/tandem/releases/download/v0.2.19/Tandem-macOS-universal.dmg" length="20730177" type="application/octet-stream" sparkle:edSignature="lK+D9ujpkBxpaziEUtCYfcbp548TLLdo1DH+7fgjukdn0aQ8ZiuZzSTXJhrmP0ABLdx8pLbTse890MiWRfBqCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: pDPIhG3mG9hkg93x2LDQd0b9y6+5fyh/ngFT29zWP3iZ0SyR5Hzh/YQPI2ThqMLR17rHA8VLMQ6KczIAaU8iAg==
+edSignature: PNsCaJnGzrshwYjaR/jqvqR2zTd8+MF3fYUGKM+Jb2f1IyXxELyXdKmGhjksKuLqf/A0Bj47SZdqmsORxpTzAA==
 length: 1052
 -->
