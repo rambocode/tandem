@@ -31,7 +31,7 @@ export type PrivacyDoc = LegalDoc;
 /** 开发者联系邮箱（用于隐私政策与 App Store 审核）。如需更换支持邮箱，改这一处即可。 */
 export const CONTACT_EMAIL = 'service@tandem-clip.com';
 const PRIVACY_UPDATED = '2026-08-17';
-const TERMS_UPDATED = '2026-06-17';
+const TERMS_UPDATED = '2026-12-21';
 
 export const privacy: Record<Lang, LegalDoc> = {
   // ───────────────────────────── English ─────────────────────────────
@@ -277,13 +277,6 @@ export const terms: Record<Lang, LegalDoc> = {
         ],
       },
       {
-        h: 'Paid features',
-        p: [
-          'Some Mac features may require a paid license. If you purchase paid features, payment processing, tax handling and license delivery may be handled by our payment provider or merchant of record.',
-          'Any prices, supported payment methods, refund windows or regional availability are shown at the point of purchase when checkout is available.',
-        ],
-      },
-      {
         h: 'Updates and availability',
         p: [
           'We may update Tandem to improve reliability, security and compatibility. Features may change over time.',
@@ -348,13 +341,6 @@ export const terms: Record<Lang, LegalDoc> = {
         ],
       },
       {
-        h: '付费功能',
-        p: [
-          '部分 Mac 功能可能需要付费授权。如果你购买付费功能，支付处理、税费处理和授权交付可能由我们的支付服务商或登记商户完成。',
-          '当结账可用时，价格、支持的支付方式、退款窗口和地区可用性会在购买页面显示。',
-        ],
-      },
-      {
         h: '更新与可用性',
         p: [
           '我们可能更新 Tandem，以提升可靠性、安全性和兼容性。功能可能随时间变化。',
@@ -413,13 +399,6 @@ export const terms: Record<Lang, LegalDoc> = {
           '所有している、またはアクセス権限のあるデバイスと内容にのみ Tandem を使用してください。',
           '違法、有害、または権利侵害となる内容の送信に Tandem を使用しないでください。',
           'デバイス、OS、ローカルネットワークの安全性は利用者自身で維持してください。',
-        ],
-      },
-      {
-        h: '有料機能',
-        p: [
-          '一部の Mac 機能には有料ライセンスが必要な場合があります。有料機能を購入する場合、決済処理、税金処理、ライセンス送付は当方の決済サービスまたは Merchant of Record により処理されることがあります。',
-          'チェックアウトが利用可能な場合、価格、対応する支払い方法、返金期間、地域別の利用可否は購入画面に表示されます。',
         ],
       },
       {

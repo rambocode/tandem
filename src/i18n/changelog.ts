@@ -27,6 +27,27 @@ export const changelog: Record<Lang, ChangelogDoc> = {
     backHome: '← Back to home',
     entries: [
       {
+        version: '0.2.19',
+        date: '2026-12-21',
+        items: [
+          'All features are now completely free — removed license keys and Pro gating; cross-device file and image transfer, extended history (up to 1,000 clips), full-text search and smart filters are unlocked for everyone',
+          'Added direct links to the author’s X account (@daveylan2) and the project repository (github.com/rambocode/tandem) in Preferences → Help / About',
+        ],
+      },
+      {
+        version: '0.2.18',
+        date: '2026-12-20',
+        items: [
+          'Quick-pick history list under the menu bar icon: right-click to hover-preview, hold Space to zoom, and press Return to restore the previous distinct item without overwriting your clipboard while browsing',
+          'Image wall and side-by-side comparison in history: browse multiple screenshots in a grid, then drag a split slider to compare two images before copying the original',
+          'Timeline playback in history: scrub by latest copy time across text, links, images and files with automatic day and 10-minute session breaks, plus separate retention limits for text and images',
+          'Studio screen recording mode: multi-track capture with camera overlay, window-following capture, resizable region selection, and crash-safe project recovery',
+          'Multi-track Studio video editor: clip dragging, keyframes, independent audio tracks with fade in/out, transitions between adjacent clips, stackable filter/effect/adjustment tracks, voiceover, captions and GIF export',
+          'Faster live area capture aligned with Shottr 1.10, with improved scrolling capture and annotation interactions',
+          'Fixed Preferences opening unexpectedly on cold launch',
+        ],
+      },
+      {
         version: '0.2.17',
         date: '2026-09-07',
         items: [
@@ -195,6 +216,27 @@ export const changelog: Record<Lang, ChangelogDoc> = {
     backHome: '← 返回首页',
     entries: [
       {
+        version: '0.2.19',
+        date: '2026-12-21',
+        items: [
+          '全面开放全部功能：移除激活码与 Pro 授权限制，跨设备文件与图片传输、最高 1,000 条历史记录、全文搜索与智能分类现已对所有用户免费开放',
+          '在「偏好设置 → 帮助 / 关于」页面补充作者 X 账号（@daveylan2）与项目代码库（github.com/rambocode/tandem）直达入口',
+        ],
+      },
+      {
+        version: '0.2.18',
+        date: '2026-12-20',
+        items: [
+          '菜单栏图标右键速取列表：悬停查看内容、按住空格放大，能确认当前剪贴板内容时自动标出上一条不同记录，按回车即可取回，浏览过程不改写剪贴板',
+          '历史记录新增图片墙与双图对比：九宫格一次浏览多张截图，选择「对比两张」拖动分界线查看差异后再复制原图',
+          '历史记录新增时间回放与分类保留上限：拖动时间轴按最近复制时间回看文字、链接、图片与文件（跨天或间隔 10 分钟自动分段），文本与图片可分别设置保留上限',
+          '录制工具栏新增工作室模式：支持摄像头叠加与分轨录制、窗口录制跟随移动与缩放、区域选框拖动调整，以及异常中断后的工程恢复',
+          '多轨工作室视频编辑器：支持多轨片段剪辑与拖动、关键帧、独立音轨与淡入淡出、相邻片段转场、可叠加滤镜/特效/调节层、旁白录制、字幕编辑与 GIF 导出',
+          '对齐 Shottr 1.10 区域取景以加快实时截图，并改进滚动长截图与标注交互',
+          '修复冷启动时意外自动打开偏好设置窗口的问题',
+        ],
+      },
+      {
         version: '0.2.17',
         date: '2026-09-07',
         items: [
@@ -362,6 +404,27 @@ export const changelog: Record<Lang, ChangelogDoc> = {
     metaDescription: 'Tandem macOS 版のリリース履歴。',
     backHome: '← ホームに戻る',
     entries: [
+      {
+        version: '0.2.19',
+        date: '2026-12-21',
+        items: [
+          '全機能を完全無料化：ライセンスキーと Pro 制限を廃止し、デバイス間のファイル・画像転送、最大 1,000 件の履歴表示、全文検索、スマートフィルターをすべてのユーザーに開放',
+          '「環境設定 → ヘルプ / このアプリについて」に開発者の X アカウント（@daveylan2）とプロジェクトリポジトリ（github.com/rambocode/tandem）へのリンクを追加',
+        ],
+      },
+      {
+        version: '0.2.18',
+        date: '2026-12-20',
+        items: [
+          'メニューバーアイコン右クリックのクイック履歴リスト：ホバーでプレビュー、Space 長押しで拡大、閲覧中にクリップボードを上書きせず Return で一つ前の異なる項目を復元',
+          '履歴の画像ウォールと 2 枚比較：グリッドで複数のスクリーンショットを一覧し、分割スライダーを動かして差分を見比べてから元画像をコピー可能に',
+          '履歴のタイムライン再生と種別ごとの保持上限：テキスト・リンク・画像・ファイルを最終コピー時刻で振り返り（日またぎや 10 分間隔で自動区切り）、テキストと画像の保持上限を個別に設定可能に',
+          'スタジオ画面収録モードを追加：カメラ重ね合わせとマルチトラック収録、ウィンドウ追従録画、範囲枠のドラッグ調整、異常終了後のプロジェクト復旧に対応',
+          'マルチトラック対応のスタジオ動画エディタ：クリップ移動、キーフレーム、フェード対応の独立音声トラック、隣接クリップ間のトランジション、重ねがけ可能なフィルター/エフェクト/調整トラック、ナレーション収録、字幕編集、GIF 書き出しに対応',
+          'Shottr 1.10 に合わせた範囲ファインダーでライブキャプチャを高速化し、スクロールキャプチャと注釈操作を改善',
+          'コールドスタート時に環境設定ウィンドウが意図せず開く問題を修正',
+        ],
+      },
       {
         version: '0.2.17',
         date: '2026-09-07',

@@ -12,7 +12,7 @@ const { lang } = Astro.props;
 const t = promotion[lang];
 const home = localizePath('/', lang);
 const linkGroups = [
-  [`${home}#toolkit`, `${home}#pro`, localizePath('/changelog/', lang), localizePath('/blog/', lang), LINKS.macDownload],
+  [`${home}#toolkit`, localizePath('/changelog/', lang), localizePath('/blog/', lang), LINKS.macDownload],
   [`${home}#faq`, localizePath('/compare/', lang), localizePath('/privacy/', lang), localizePath('/terms/', lang)],
   [localizePath('/', 'zh'), localizePath('/', 'en'), localizePath('/', 'ja')],
 ];

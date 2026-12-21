@@ -42,12 +42,12 @@ export const compare: Record<Lang, CompareStrings> = {
     lead: 'Every clipboard tool makes different trade-offs. Here is an honest look at where Tandem fits next to Paste, Pastebot, Maccy and Apple’s built-in Universal Clipboard.',
     columns: ['Tandem', 'Paste', 'Pastebot', 'Maccy', 'Universal Clipboard'],
     rows: [
-      { feature: 'Price', cells: ['$19.99 once', '$29.99 / year', '$12.99 once', 'Free (open source)', 'Free (built-in)'] },
+      { feature: 'Price', cells: ['Free', '$29.99 / year', '$12.99 once', 'Free (open source)', 'Free (built-in)'] },
       { feature: 'Mac + iPhone', cells: ['yes', 'yes', 'Mac only', 'Mac only', 'yes'] },
       { feature: 'Works without any cloud', cells: ['yes', 'no', 'no', 'yes', 'no'] },
       { feature: 'Account required', cells: ['None', 'Apple ID + subscription', 'Apple ID (iCloud sync)', 'None', 'Apple ID'] },
-      { feature: 'Clipboard history', cells: ['500 clips (Pro)', 'yes', 'yes', 'yes', 'no'] },
-      { feature: 'File & image transfer', cells: ['LAN, E2E, up to 50 MB (Pro)', 'via iCloud', 'no', 'no', 'no'] },
+      { feature: 'Clipboard history', cells: ['Up to 1,000 clips', 'yes', 'yes', 'yes', 'no'] },
+      { feature: 'File & image transfer', cells: ['LAN, E2E encrypted', 'via iCloud', 'no', 'no', 'no'] },
       { feature: 'Full-text search', cells: ['yes', 'yes', 'yes', 'yes', 'no'] },
       { feature: 'Screenshots & image markup', cells: ['Built in, free', 'no', 'no', 'no', 'no'] },
     ],
@@ -56,7 +56,7 @@ export const compare: Record<Lang, CompareStrings> = {
     vs: [
       {
         heading: 'Tandem vs Paste',
-        body: 'Paste is a polished clipboard manager with iCloud sync across Mac, iPhone and iPad — and a subscription. Tandem takes the opposite stance on both counts: your clips sync peer-to-peer over your own Wi-Fi and never touch a server, and Pro is a one-time $19.99 instead of $29.99 every year. If you want cloud sync everywhere you go, Paste is a fine choice; if you want your clipboard to stay home, that is what Tandem is built for.',
+        body: 'Paste is a polished clipboard manager with iCloud sync across Mac, iPhone and iPad — and a subscription. Tandem takes the opposite stance on both counts: your clips sync peer-to-peer over your own Wi-Fi and never touch a server, and every feature is completely free instead of $29.99 every year. If you want cloud sync everywhere you go, Paste is a fine choice; if you want your clipboard to stay home, that is what Tandem is built for.',
       },
       {
         heading: 'Tandem vs Pastebot & Maccy',
@@ -69,7 +69,7 @@ export const compare: Record<Lang, CompareStrings> = {
     ],
     cta: {
       heading: 'Try Tandem free',
-      lead: 'Core sync is free forever. Pro is $19.99, once.',
+      lead: 'All features free — no account, no subscription, no cloud.',
       mac: 'Download for Mac',
       ios: 'Get it on iPhone',
     },
@@ -87,12 +87,12 @@ export const compare: Record<Lang, CompareStrings> = {
     lead: '每个剪贴板工具都有自己的取舍。这里诚实地对比 Tandem 与 Paste、Pastebot、Maccy 以及苹果自带的通用剪贴板。',
     columns: ['Tandem', 'Paste', 'Pastebot', 'Maccy', '通用剪贴板'],
     rows: [
-      { feature: '价格', cells: ['$19.99 买断', '$29.99 / 年', '$12.99 买断', '免费（开源）', '免费（系统自带）'] },
+      { feature: '价格', cells: ['免费', '$29.99 / 年', '$12.99 买断', '免费（开源）', '免费（系统自带）'] },
       { feature: 'Mac + iPhone 双端', cells: ['yes', 'yes', '仅 Mac', '仅 Mac', 'yes'] },
       { feature: '完全不经过云', cells: ['yes', 'no', 'no', 'yes', 'no'] },
       { feature: '是否需要账号', cells: ['不需要', 'Apple ID + 订阅', 'Apple ID（iCloud 同步）', '不需要', 'Apple ID'] },
-      { feature: '剪贴板历史', cells: ['500 条（Pro）', 'yes', 'yes', 'yes', 'no'] },
-      { feature: '文件与图片传输', cells: ['局域网 E2E，≤ 50 MB（Pro）', '经 iCloud', 'no', 'no', 'no'] },
+      { feature: '剪贴板历史', cells: ['最高 1,000 条', 'yes', 'yes', 'yes', 'no'] },
+      { feature: '文件与图片传输', cells: ['局域网 E2E 加密直传', '经 iCloud', 'no', 'no', 'no'] },
       { feature: '全文搜索', cells: ['yes', 'yes', 'yes', 'yes', 'no'] },
       { feature: '截屏与图片标注', cells: ['内置，免费', 'no', 'no', 'no', 'no'] },
     ],
@@ -101,7 +101,7 @@ export const compare: Record<Lang, CompareStrings> = {
     vs: [
       {
         heading: 'Tandem vs Paste',
-        body: 'Paste 是一款打磨精致的剪贴板管理器，通过 iCloud 在 Mac、iPhone、iPad 间同步——代价是订阅制，以及你的剪贴板要经过云端。Tandem 在这两点上都走了相反的路：内容在你自己的 Wi-Fi 里点对点直传，从不接触任何服务器；Pro 是 $19.99 一次买断，而不是每年 $29.99。想要随时随地云同步，Paste 很好；想让剪贴板不出家门，Tandem 就是为此而生。',
+        body: 'Paste 是一款打磨精致的剪贴板管理器，通过 iCloud 在 Mac、iPhone、iPad 间同步——代价是订阅制，以及你的剪贴板要经过云端。Tandem 在这两点上都走了相反的路：内容在你自己的 Wi-Fi 里点对点直传，从不接触任何服务器；所有功能完全免费，而不是每年 $29.99。想要随时随地云同步，Paste 很好；想让剪贴板不出家门，Tandem 就是为此而生。',
       },
       {
         heading: 'Tandem vs Pastebot 与 Maccy',
@@ -113,8 +113,8 @@ export const compare: Record<Lang, CompareStrings> = {
       },
     ],
     cta: {
-      heading: '免费试用 Tandem',
-      lead: '核心同步永久免费。Pro $19.99，只付一次。',
+      heading: '免费使用 Tandem',
+      lead: '全部功能免费开放，无账号、无订阅、无云端。',
       mac: '下载 Mac 版',
       ios: '在 iPhone 上获取',
     },
@@ -132,12 +132,12 @@ export const compare: Record<Lang, CompareStrings> = {
     lead: 'クリップボードツールにはそれぞれのトレードオフがあります。Paste・Pastebot・Maccy・Apple 標準のユニバーサルクリップボードと Tandem を率直に比較します。',
     columns: ['Tandem', 'Paste', 'Pastebot', 'Maccy', 'ユニバーサルクリップボード'],
     rows: [
-      { feature: '価格', cells: ['$19.99 買い切り', '$29.99 / 年', '$12.99 買い切り', '無料（OSS）', '無料（OS 標準）'] },
+      { feature: '価格', cells: ['無料', '$29.99 / 年', '$12.99 買い切り', '無料（OSS）', '無料（OS 標準）'] },
       { feature: 'Mac + iPhone 対応', cells: ['yes', 'yes', 'Mac のみ', 'Mac のみ', 'yes'] },
       { feature: 'クラウドを一切使わない', cells: ['yes', 'no', 'no', 'yes', 'no'] },
       { feature: 'アカウント要否', cells: ['不要', 'Apple ID + サブスク', 'Apple ID（iCloud 同期）', '不要', 'Apple ID'] },
-      { feature: 'クリップボード履歴', cells: ['500 件（Pro）', 'yes', 'yes', 'yes', 'no'] },
-      { feature: 'ファイル・画像転送', cells: ['LAN・E2E・最大 50 MB（Pro）', 'iCloud 経由', 'no', 'no', 'no'] },
+      { feature: 'クリップボード履歴', cells: ['最大 1,000 件', 'yes', 'yes', 'yes', 'no'] },
+      { feature: 'ファイル・画像転送', cells: ['LAN・E2E 暗号化直送', 'iCloud 経由', 'no', 'no', 'no'] },
       { feature: '全文検索', cells: ['yes', 'yes', 'yes', 'yes', 'no'] },
       { feature: 'スクリーンショットと画像注釈', cells: ['内蔵・無料', 'no', 'no', 'no', 'no'] },
     ],
@@ -146,7 +146,7 @@ export const compare: Record<Lang, CompareStrings> = {
     vs: [
       {
         heading: 'Tandem vs Paste',
-        body: 'Paste は iCloud 経由で Mac・iPhone・iPad を同期する完成度の高いクリップボードマネージャーですが、サブスクリプション制で、クリップボードはクラウドを経由します。Tandem はその両方で逆の選択をしました：データは自分の Wi-Fi 内で P2P 直送され、サーバーには一切触れません。Pro は年額 $29.99 ではなく、$19.99 の買い切りです。',
+        body: 'Paste は iCloud 経由で Mac・iPhone・iPad を同期する完成度の高いクリップボードマネージャーですが、サブスクリプション制で、クリップボードはクラウドを経由します。Tandem はその両方で逆の選択をしました：データは自分の Wi-Fi 内で P2P 直送され、サーバーには一切触れません。さらに年額 $29.99 ではなく、すべての機能を完全無料で利用できます。',
       },
       {
         heading: 'Tandem vs Pastebot・Maccy',
@@ -158,8 +158,8 @@ export const compare: Record<Lang, CompareStrings> = {
       },
     ],
     cta: {
-      heading: 'Tandem を無料で試す',
-      lead: 'コア機能はずっと無料。Pro は $19.99 の買い切りです。',
+      heading: 'Tandem を無料で使う',
+      lead: 'すべての機能が無料——アカウントなし、サブスクなし、クラウドなし。',
       mac: 'Mac 版をダウンロード',
       ios: 'iPhone で入手',
     },

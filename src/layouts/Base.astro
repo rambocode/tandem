@@ -51,10 +51,7 @@ const defaultJsonLd = {
   applicationCategory: 'UtilitiesApplication',
   description: pageDesc,
   url: SITE.domain,
-  offers: [
-    { '@type': 'Offer', name: 'Tandem Core', price: '0', priceCurrency: 'USD' },
-    { '@type': 'Offer', name: 'Tandem Pro (lifetime)', price: '19.99', priceCurrency: 'USD' },
-  ],
+  offers: { '@type': 'Offer', name: 'Tandem', price: '0', priceCurrency: 'USD' },
 };
 const jsonLd = JSON.stringify(structuredData ?? defaultJsonLd);
 ---

@@ -1,6 +1,6 @@
 /**
  * 三语文案字典（en / zh / ja）。
- * 大量文案直接取自 App i18n（slogan、Pro 功能描述、信任点等），保持口径一致。
+ * 大量文案直接取自 App i18n（slogan、功能描述、信任点等），保持口径一致。
  * en 为类型基准；zh/ja 必须与 en 结构完全对齐。
  */
 
@@ -17,11 +17,6 @@ interface Feature {
   title: string;
   desc: string;
 }
-interface ProRow {
-  feature: string;
-  free: string;
-  pro: string;
-}
 interface Faq {
   q: string;
   a: string;
@@ -29,7 +24,7 @@ interface Faq {
 
 export interface Strings {
   meta: { title: string; description: string };
-  nav: { features: string; pro: string; faq: string; download: string };
+  nav: { features: string; faq: string; download: string };
   hero: {
     badge: string;
     title: string;
@@ -48,20 +43,6 @@ export interface Strings {
   };
   pills: { lan: string; noCloud: string; oneTime: string };
   features: { heading: string; lead: string; items: Feature[] };
-  pro: {
-    badge: string;
-    heading: string;
-    lead: string;
-    /** Pro 售价，如 '$19.99'（在网站明示价格，满足支付平台合规要求） */
-    price: string;
-    /** 价格说明，如 'One-time purchase · lifetime license' */
-    priceNote: string;
-    free: string;
-    proLabel: string;
-    rows: ProRow[];
-    yes: string;
-    no: string;
-  };
   security: { heading: string; lead: string; points: Feature[] };
   faq: { heading: string; items: Faq[] };
   footer: {
@@ -83,7 +64,7 @@ export const ui: Record<Lang, Strings> = {
       description:
         'Sync clipboard content, screenshots and files from Mac to iPhone over an encrypted local connection, with capture, OCR, recording and image editing built in.',
     },
-    nav: { features: 'Features', pro: 'Pro', faq: 'FAQ', download: 'Download' },
+    nav: { features: 'Features', faq: 'FAQ', download: 'Download' },
     hero: {
       badge: 'LAN clipboard · No account, no cloud',
       title: 'Automatic on Mac,\ninstant on iPhone.',
@@ -120,25 +101,6 @@ export const ui: Record<Lang, Strings> = {
         { title: 'Dark mode & your language', desc: 'Follows the system appearance and language. English, 简体中文 and 日本語 built in.' },
       ],
     },
-    pro: {
-      badge: 'Tandem Pro',
-      heading: 'Unlock more room for serious workflows',
-      lead: 'Tandem Pro on Mac adds files, deeper history and search for people who move more between devices.',
-      price: '$19.99',
-      priceNote: 'One-time purchase · lifetime license, no subscription',
-      free: 'Core',
-      proLabel: 'Pro',
-      rows: [
-        { feature: 'Clipboard sync (text, link, code, color)', free: 'yes', pro: 'yes' },
-        { feature: 'QR / 6-digit pairing', free: 'yes', pro: 'yes' },
-        { feature: 'Share Extension & custom keyboard', free: 'yes', pro: 'yes' },
-        { feature: 'File & image transfer (E2E, up to 50 MB)', free: 'no', pro: 'yes' },
-        { feature: 'Clipboard history', free: '20 clips', pro: '500 clips' },
-        { feature: 'Full-text search & smart filters', free: 'no', pro: 'yes' },
-      ],
-      yes: 'Included',
-      no: '—',
-    },
     security: {
       heading: 'Private by design',
       lead: 'Your clips never leave the local network. There is no server in the middle, because there is no server at all.',
@@ -153,7 +115,7 @@ export const ui: Record<Lang, Strings> = {
       items: [
         { q: 'Do my devices need to be on the same Wi-Fi?', a: 'Yes. Tandem syncs over the local network only, so your Mac and iPhone should be on the same Wi-Fi (or the same LAN). Nothing goes through the cloud.' },
         { q: 'Do I need an account?', a: 'No. There is no sign-up and no cloud. You pair your devices once with a QR or 6-digit code and you are done.' },
-        { q: 'What can I sync?', a: 'Text, links, code snippets and colors in Core. Tandem Pro adds files and images up to 50 MB, all end-to-end encrypted.' },
+        { q: 'What can I sync?', a: 'Text, links, code snippets, colors, screenshots, images and files — all free and end-to-end encrypted.' },
         { q: 'What does the iPhone app send to Tandem?', a: 'Nothing to us. iPhone data moves only between your paired devices over the local network.' },
         { q: 'What are the system requirements?', a: 'macOS 14 (Sonoma) or later on the Mac, and iOS 16 or later on iPhone.' },
         { q: 'How is this different from Apple’s Universal Clipboard?', a: 'Universal Clipboard keeps no history — each copy overwrites the last — cannot transfer arbitrary files, and can be unreliable. Tandem syncs continuously, keeps a searchable history, and transfers files up to 50 MB, all without your data ever leaving the local network.' },
@@ -163,7 +125,7 @@ export const ui: Record<Lang, Strings> = {
       tagline: 'LAN clipboard · No account, no cloud',
       rights: 'All rights reserved.',
       product: 'Product',
-      links: ['Features', 'Pro', 'FAQ', 'Compare'],
+      links: ['Features', 'FAQ', 'Compare'],
       privacy: 'Privacy Policy',
       terms: 'Terms of Service',
       changelog: 'Changelog',
@@ -177,7 +139,7 @@ export const ui: Record<Lang, Strings> = {
       description:
         '把 Mac 上的剪贴板、截图与文件通过加密局域网直达 iPhone，并提供截图、OCR、录屏与图片编辑。无账号，无云端。',
     },
-    nav: { features: '功能', pro: 'Pro', faq: '常见问题', download: '下载' },
+    nav: { features: '功能', faq: '常见问题', download: '下载' },
     hero: {
       badge: '局域网剪贴板 · 无账号，无云端',
       title: 'Mac 自动同步，\niPhone 一触即达。',
@@ -214,25 +176,6 @@ export const ui: Record<Lang, Strings> = {
         { title: '深色模式 · 多语言', desc: '跟随系统外观与语言，内置 English、简体中文与日本語。' },
       ],
     },
-    pro: {
-      badge: 'Tandem Pro',
-      heading: '为更高频的跨设备工作流解锁更多空间',
-      lead: 'Mac 端 Tandem Pro 增加文件传输、大容量历史与全文搜索，适合更频繁地在设备间搬运内容。',
-      price: '$19.99',
-      priceNote: '一次性买断 · 永久授权，无订阅',
-      free: '基础版',
-      proLabel: 'Pro',
-      rows: [
-        { feature: '剪贴板同步（文本 / 链接 / 代码 / 颜色）', free: 'yes', pro: 'yes' },
-        { feature: '二维码 / 6 位码配对', free: 'yes', pro: 'yes' },
-        { feature: '分享扩展与自定义键盘', free: 'yes', pro: 'yes' },
-        { feature: '文件 & 图片传输（端到端加密，≤ 50 MB）', free: 'no', pro: 'yes' },
-        { feature: '剪贴板历史记录', free: '20 条', pro: '500 条' },
-        { feature: '全文搜索 & 智能分类', free: 'no', pro: 'yes' },
-      ],
-      yes: '包含',
-      no: '—',
-    },
     security: {
       heading: '从设计之初就为隐私',
       lead: '你的内容从不离开局域网。中间没有任何服务器——因为根本不存在服务器。',
@@ -247,7 +190,7 @@ export const ui: Record<Lang, Strings> = {
       items: [
         { q: '两台设备需要连同一个 Wi-Fi 吗？', a: '需要。Tandem 仅在局域网内同步，因此 Mac 与 iPhone 应处于同一 Wi-Fi（或同一局域网），数据不经过云端。' },
         { q: '需要注册账号吗？', a: '不需要。没有注册、没有云端。用二维码或 6 位验证码配对一次即可使用。' },
-        { q: '可以同步哪些内容？', a: '基础版支持文本、链接、代码片段和颜色。Tandem Pro 增加最大 50 MB 的文件与图片传输，全部端到端加密。' },
+        { q: '可以同步哪些内容？', a: '支持文本、链接、代码片段、颜色、截图、图片与文件同步，全部免费且端到端加密。' },
         { q: 'iPhone 版会向 Tandem 发送什么数据？', a: '不会向我们发送任何数据。iPhone 上的内容只会在你已配对的设备之间通过局域网传输。' },
         { q: '系统要求是什么？', a: 'Mac 端需要 macOS 14 (Sonoma) 或更高版本，iPhone 端需要 iOS 16 或更高版本。' },
         { q: '和苹果自带的通用剪贴板有什么区别？', a: '通用剪贴板没有历史记录（复制新内容会覆盖上一条）、不能传任意文件，而且时常失灵。Tandem 持续同步、保留可搜索的历史记录，还能传输最大 50 MB 的文件——数据同样不出局域网。' },
@@ -257,7 +200,7 @@ export const ui: Record<Lang, Strings> = {
       tagline: '局域网剪贴板 · 无账号，无云端',
       rights: '保留所有权利。',
       product: '产品',
-      links: ['功能', 'Pro', '常见问题', '横向对比'],
+      links: ['功能', '常见问题', '横向对比'],
       privacy: '隐私政策',
       terms: '服务条款',
       changelog: '更新日志',
@@ -271,7 +214,7 @@ export const ui: Record<Lang, Strings> = {
       description:
         'Mac のクリップボード、スクリーンショット、ファイルを暗号化した LAN で iPhone へ。キャプチャ、OCR、画面収録、画像編集も備えます。',
     },
-    nav: { features: '機能', pro: 'Pro', faq: 'よくある質問', download: 'ダウンロード' },
+    nav: { features: '機能', faq: 'よくある質問', download: 'ダウンロード' },
     hero: {
       badge: 'LAN クリップボード · アカウントなし、クラウドなし',
       title: 'Mac で自動同期、\niPhone でワンタップ。',
@@ -308,25 +251,6 @@ export const ui: Record<Lang, Strings> = {
         { title: 'ダークモード · 多言語', desc: 'システムの外観と言語に追従。English・简体中文・日本語を内蔵。' },
       ],
     },
-    pro: {
-      badge: 'Tandem Pro',
-      heading: '本格的なワークフローに、より多くの余裕を',
-      lead: 'Mac 版 Tandem Pro では、ファイル転送・大容量履歴・検索を追加し、デバイス間でより多くの内容を扱えます。',
-      price: '$19.99',
-      priceNote: '買い切り · 永続ライセンス、サブスクなし',
-      free: 'Core',
-      proLabel: 'Pro',
-      rows: [
-        { feature: 'クリップボード同期（テキスト / リンク / コード / カラー）', free: 'yes', pro: 'yes' },
-        { feature: 'QR / 6 桁コードのペアリング', free: 'yes', pro: 'yes' },
-        { feature: '共有エクステンションとカスタムキーボード', free: 'yes', pro: 'yes' },
-        { feature: 'ファイル & 画像転送（E2E、最大 50 MB）', free: 'no', pro: 'yes' },
-        { feature: 'クリップボード履歴', free: '20 件', pro: '500 件' },
-        { feature: '全文検索 & スマートフィルター', free: 'no', pro: 'yes' },
-      ],
-      yes: '対応',
-      no: '—',
-    },
     security: {
       heading: '設計段階からプライベート',
       lead: 'あなたの内容がローカルネットワークの外に出ることはありません。間にサーバーはありません——そもそもサーバーが存在しないからです。',
@@ -341,7 +265,7 @@ export const ui: Record<Lang, Strings> = {
       items: [
         { q: '同じ Wi-Fi に接続している必要がありますか？', a: 'はい。Tandem はローカルネットワークのみで同期するため、Mac と iPhone は同じ Wi-Fi（または同じ LAN）にある必要があります。クラウドは経由しません。' },
         { q: 'アカウントは必要ですか？', a: 'いいえ。登録もクラウドもありません。QR または 6 桁コードで一度ペアリングすれば完了です。' },
-        { q: '何を同期できますか？', a: 'Core ではテキスト・リンク・コード・カラー。Tandem Pro では最大 50 MB のファイルと画像も、すべてエンドツーエンド暗号化で送れます。' },
+        { q: '何を同期できますか？', a: 'テキスト・リンク・コード・カラー・スクリーンショット・画像・ファイルをすべて無料で、エンドツーエンド暗号化して送れます。' },
         { q: 'iPhone 版は Tandem にどんなデータを送りますか？', a: '当方には何も送信しません。iPhone 上の内容は、ペアリング済みデバイス間でローカルネットワーク上を移動するだけです。' },
         { q: '動作環境は？', a: 'Mac は macOS 14 (Sonoma) 以降、iPhone は iOS 16 以降が必要です。' },
         { q: 'Apple のユニバーサルクリップボードと何が違いますか？', a: 'ユニバーサルクリップボードには履歴がなく（新しいコピーが前の内容を上書き）、任意のファイルは送れず、動作が不安定なこともあります。Tandem は常時同期し、検索可能な履歴を保持し、最大 50 MB のファイルも転送できます——データが LAN の外に出ることはありません。' },
@@ -351,7 +275,7 @@ export const ui: Record<Lang, Strings> = {
       tagline: 'LAN クリップボード · アカウントなし、クラウドなし',
       rights: 'All rights reserved.',
       product: '製品',
-      links: ['機能', 'Pro', 'よくある質問', '比較'],
+      links: ['機能', 'よくある質問', '比較'],
       privacy: 'プライバシーポリシー',
       terms: '利用規約',
       changelog: '更新履歴',
